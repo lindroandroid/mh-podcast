@@ -11,6 +11,12 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
+    <itunes:image href="https://lindroandroid.github.io/mh-podcast/cover.png"/>
+    <image>
+      <url>https://lindroandroid.github.io/mh-podcast/cover.png</url>
+      <title>아침 신문 헤드라인</title>
+      <link>https://lindroandroid.github.io/mh-podcast/</link>
+    </image>
     <lastBuildDate>Thu, 17 Dec 2026 21:00:00 +0900</lastBuildDate>
     <item>
       <title>2026-12-17 (목) 민심 이반, 탄핵 후폭풍, 6070의 은퇴 포기와 2030의 구직 포기</title>
