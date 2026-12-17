@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>아침 신문 헤드라인</title>
+    <link>https://lindroandroid.github.io/mh-podcast/</link>
+    <language>ko</language>
+    <description>국내 주요 종합지·경제지 아침 1면 헤드라인을 주제별로 묶어 해설하는 데일리 브리핑.</description>
+    <copyright>Daily News Brief</copyright>
+    <itunes:author>Daily News Brief</itunes:author>
+    <itunes:summary>국내 주요 종합지·경제지 아침 1면 헤드라인을 주제별로 묶어 해설하는 데일리 브리핑.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="News"/>
+    <lastBuildDate>Thu, 17 Dec 2026 21:00:00 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-17 (목) 민심 이반, 탄핵 후폭풍, 6070의 은퇴 포기와 2030의 구직 포기</title>
+      <description>조선일보·중앙일보·동아일보·한겨레·경향신문·한국일보·한국경제·매일경제·서울경제 등 9개지 1면을 주제별로 정리했습니다. 대통령 지지율 첫 20%대와 40대·호남 이탈, 현직 법원장 첫 사의로 본 대법원장 탄핵 후폭풍, 마러라고 한미 정상회담의 핵잠·전작권·관세 의제, 모두의 AI 편향 논란, 6070 은퇴 포기와 2030 구직 포기로 본 노동시장 역전, 킹달러 귀환과 부실징후기업 308곳, 무인택시 1대와 웨이모 4000대의 격차, 아시아나 38년 역사 마감과 통합 대한항공 출범까지 다룹니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/2026-12-17-headlines.mp3" length="7079276" type="audio/mpeg"/>
+      <guid isPermaLink="false">mh-podcast-2026-12-17-headlines</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0900</pubDate>
+      <itunes:duration>14:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
