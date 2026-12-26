@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Car Story</title>
+    <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
+    <language>ko</language>
+    <description>명차의 탄생 비화부터 세대별 변천사, 엔진과 디자인, 흥미로운 에피소드까지 드라이브하며 편하게 듣는 자동차 스토리 팟캐스트.</description>
+    <copyright>Car Story Brief</copyright>
+    <itunes:author>Car Story Brief</itunes:author>
+    <itunes:summary>명차의 탄생 비화부터 세대별 변천사, 엔진과 디자인, 흥미로운 에피소드까지 드라이브하며 편하게 듣는 자동차 스토리 팟캐스트.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Leisure">
+      <itunes:category text="Automotive"/>
+    </itunes:category>
+    <itunes:image href="https://lindroandroid.github.io/mh-podcast/car-story/cover-v1.jpg"/>
+    <image>
+      <url>https://lindroandroid.github.io/mh-podcast/car-story/cover-v1.jpg</url>
+      <title>Car Story</title>
+      <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
+    </image>
+    <lastBuildDate>Sun, 27 Dec 2026 01:20:00 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-27 (일) [Car Story] 포드 머스탱 62년사 — 2,368달러의 조랑말에서 7세대 다크호스까지</title>
+      <description>Car Story 첫 번째 에피소드. 1964년 4월 17일 뉴욕 세계박람회에서 2,368달러로 데뷔해 첫날 2만 2,000대, 18개월 만에 100만 대가 팔린 1세대 머스탱의 탄생 비화(리 아이아코카·포드 팰컨·캐롤 셸비 GT350/GT500·영화 불릿)부터 오일쇼크 시련기의 2세대 머스탱 II, 말 엠블럼이 사라졌던 3세대 폭스바디와 팬들이 전륜구동화를 막아낸 일화, 한국에 정식 수입되기 시작한 4세대, 레트로 부활의 5세대(코요테 V8·엠파이어 스테이트 빌딩 50주년 이벤트), 글로벌 스포츠카로 거듭난 6세대(독립식 서스펜션·2.3 에코부스트·1,000만 대 돌파), 그리고 7세대 S650(다크호스 500마력·폭스바디 계기판 테마·2026년 다크호스 SC)까지 16분 47초 동안 재미있게 풀어 봅니다. 중국 상표권 소송 일화와 여성 고객 40% 비화도 함께 담았습니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/car-story/2026-12-27-mustang.mp3" length="8060176" type="audio/mpeg"/>
+      <guid isPermaLink="false">car-story-podcast-2026-12-27-mustang</guid>
+      <pubDate>Sun, 27 Dec 2026 01:20:00 +0900</pubDate>
+      <itunes:duration>16:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
