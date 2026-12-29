@@ -19,7 +19,17 @@
       <title>Car Story</title>
       <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 22:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:30:00 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-29 (화) [Car Story] 스페셜 — 엔진 구조와 소리의 비밀: 직렬 4·6기통, V6·V8, 수평대향까지</title>
+      <description>Car Story 스페셜 편(14분 27초 · 수진·태훈). 같은 휘발유를 태우는데 왜 머슬카는 우르릉거리고 페라리는 비명을 지르며 포르쉐는 째앵 하고 울릴까요? ① 720도 폭발 간격과 1차·2차 진동, 직렬 4기통(밸런스 샤프트)과 '완벽한 균형' 직렬 6기통(실키 식스), ② 60도 vs 90도 V6와 크로스플레인 V8(엇박자 머슬카 사운드) vs 플랫플레인 V8(F1 고음 절규)의 크랭크축 비밀, ③ 수평대향(박서) 포르쉐와 스바루 부등장 매니폴드 럼블 사운드, 아우디 직렬 5기통('하프 V10')과 마쓰다 로터리, 그리고 전기차 사운드 디자인까지 한 번에 정리했습니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/car-story/2026-12-29-engine-sound.mp3" length="6933164" type="audio/mpeg"/>
+      <guid isPermaLink="false">car-story-podcast-2026-12-29-engine-sound</guid>
+      <pubDate>Tue, 29 Dec 2026 18:30:00 +0900</pubDate>
+      <itunes:duration>14:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lindroandroid.github.io/mh-podcast/car-story/sp04-engine-sound-v2.jpg"/>
+    </item>
     <item>
       <title>2026-12-28 (월) [Car Story] 스페셜 — 마력·토크·변속기·터보·안전장치, 헷갈리는 자동차 스펙과 기계 용어 총정리</title>
       <description>Car Story 스페셜 편(15분 56초 · 수진·민호). 카탈로그와 자동차 리뷰에 자주 등장하지만 막상 설명하기 헷갈리는 핵심 스펙과 기계 용어들을 알기 쉬운 비유로 총정리했습니다. ① 마력(hp/PS) vs 토크(Nm)와 휠 토크·플랫 토크, ② 자동(토크컨버터)·DCT(건식/습식)·CVT 변속기와 터보·슈퍼차저·자연흡기(터보 랙·다운사이징), ③ 급제동 시 페달이 떨리는 ABS, 자세를 바로잡는 ESC/VDC·TCS, 내리막길 페이드/베이퍼록을 막아 주는 엔진 브레이크와 회생제동까지 한 번에 정리했습니다.</description>
