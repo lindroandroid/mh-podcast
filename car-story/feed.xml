@@ -19,7 +19,17 @@
       <title>Car Story</title>
       <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 18:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:30:00 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-31 (목) [Car Story] 스페셜 — 하이브리드·전기차 기술 총정리: 직렬·병렬·직병렬, 400V vs 800V, LFP vs NCM</title>
+      <description>Car Story 스페셜 편(15분 21초 · 서연·현우). 카탈로그와 리뷰에 자주 나오지만 헷갈리는 하이브리드와 전기차 핵심 기술을 세 덩어리로 정리했습니다. ① 직렬형(EREV·e-POWER)·병렬형(현대·기아)·직병렬형(토요타 유성기어) 하이브리드 구조 차이와 48V 마일드/PHEV 개념, ② 전력=전압×전류로 푸는 400V vs 800V 시스템의 발열·전선 무게·초급속 충전 커브 차이와 E-GMP 멀티 급속 충전, ③ LFP vs NCM 배터리의 에너지 밀도·가격·열 안정성·겨울철 저온 성능과 100% 충전(셀 밸런싱) 관리 팁까지 한 번에 정리했습니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/car-story/2026-12-31-ev-hybrid.mp3" length="7371884" type="audio/mpeg"/>
+      <guid isPermaLink="false">car-story-podcast-2026-12-31-ev-hybrid</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0900</pubDate>
+      <itunes:duration>15:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lindroandroid.github.io/mh-podcast/car-story/sp03-ev-hybrid-v2.jpg"/>
+    </item>
     <item>
       <title>2026-12-30 (수) [Car Story] 스페셜 — 서스펜션·하체 총정리: 토션빔 vs 멀티링크 vs 에어 서스펜션</title>
       <description>Car Story 스페셜 편(16분 51초 · 지우·현우). 과속방지턱을 넘을 때 차 밑바닥에서 벌어지는 일을 알기 쉽게 총정리했습니다. ① 스프링과 댐퍼(쇼크업소버)의 역할과 현가하질량(언스프렁 매스), 전륜 맥퍼슨 스트럿 vs 더블 위시본, ② 후륜의 영원한 라이벌 토션빔 vs 멀티링크의 구조·원가·공간·승차감 차이와 스테빌라이저 바(안티롤바)의 트레이드오프, ③ 에어 서스펜션과 전자제어(ECS)·마그네틱 라이드(MRC)·프리뷰 서스펜션, 다운스프링/코일오버, 휠 얼라인먼트(캠버·토우·캐스터) 점검 팁까지 한 번에 정리했습니다.</description>
