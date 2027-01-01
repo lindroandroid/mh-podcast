@@ -19,7 +19,17 @@
       <title>Car Story</title>
       <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 18:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:30:00 +0900</lastBuildDate>
+    <item>
+      <title>2027-01-01 (금) [Car Story] 스페셜 — 공기역학·차체 설계 총정리: Cd 값, 스포일러·디퓨저, 모노코크 vs 바디온프레임</title>
+      <description>Car Story 스페셜 편(16분 06초 · 서연·태훈). 자동차의 겉모습과 뼈대를 결정하는 공기역학과 차체 설계를 세 덩어리로 정리했습니다. ① 속도가 2배면 저항은 4배·필요 마력은 8배라는 공식과 Cd 값 vs 전면 투영면적(CdA), 빗방울과 캄테일, 액티브 에어 플랩·에어 커튼·플러시 도어 핸들·언더커버, ② 양력을 끊는 스포일러 vs 다운포스를 만드는 리어 윙·DRS, 프론트 스플리터와 벤투리 효과의 디퓨저·사이드 스커트, ③ 모노코크(유니바디) vs 바디 온 프레임(래더 프레임)의 장단점과 전기차 시대의 스케이트보드 플랫폼·셀 투 바디(CTB)·기가캐스팅까지 한 번에 정리했습니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/car-story/2027-01-01-aero-body.mp3" length="7730436" type="audio/mpeg"/>
+      <guid isPermaLink="false">car-story-podcast-2027-01-01-aero-body</guid>
+      <pubDate>Fri, 01 Jan 2027 18:30:00 +0900</pubDate>
+      <itunes:duration>16:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lindroandroid.github.io/mh-podcast/car-story/sp05-aero-v2.jpg"/>
+    </item>
     <item>
       <title>2026-12-31 (목) [Car Story] 스페셜 — 하이브리드·전기차 기술 총정리: 직렬·병렬·직병렬, 400V vs 800V, LFP vs NCM</title>
       <description>Car Story 스페셜 편(15분 21초 · 서연·현우). 카탈로그와 리뷰에 자주 나오지만 헷갈리는 하이브리드와 전기차 핵심 기술을 세 덩어리로 정리했습니다. ① 직렬형(EREV·e-POWER)·병렬형(현대·기아)·직병렬형(토요타 유성기어) 하이브리드 구조 차이와 48V 마일드/PHEV 개념, ② 전력=전압×전류로 푸는 400V vs 800V 시스템의 발열·전선 무게·초급속 충전 커브 차이와 E-GMP 멀티 급속 충전, ③ LFP vs NCM 배터리의 에너지 밀도·가격·열 안정성·겨울철 저온 성능과 100% 충전(셀 밸런싱) 관리 팁까지 한 번에 정리했습니다.</description>
