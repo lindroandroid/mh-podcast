@@ -19,7 +19,17 @@
       <title>Car Story</title>
       <link>https://lindroandroid.github.io/mh-podcast/car-story/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 18:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:30:00 +0900</lastBuildDate>
+    <item>
+      <title>[Car Story] EP.07 현대자동차 59년사 — 포니의 도전에서 글로벌 톱3·제네시스까지</title>
+      <description>Car Story 일곱 번째 이야기(15분 25초 · 지우·민호). 1967년 설립부터 포니(1975)의 국산화 도전, 엑셀·쏘나타·그랜저의 국민차 시대, 글로벌 톱3 도약과 제네시스 독립, E-GMP 전기차·픽셀 디자인까지 현대자동차 59년 역사를 생생하게 따라갑니다.</description>
+      <enclosure url="https://lindroandroid.github.io/mh-podcast/car-story/2027-01-02-hyundai-history.mp3" length="7402220" type="audio/mpeg"/>
+      <guid isPermaLink="false">car-story-podcast-2027-01-02-hyundai-history</guid>
+      <pubDate>Sat, 02 Jan 2027 18:30:00 +0900</pubDate>
+      <itunes:duration>15:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lindroandroid.github.io/mh-podcast/car-story/ep7-hyundai-v2.jpg"/>
+    </item>
     <item>
       <title>2027-01-01 (금) [Car Story] 스페셜 — 공기역학·차체 설계 총정리: Cd 값, 스포일러·디퓨저, 모노코크 vs 바디온프레임</title>
       <description>Car Story 스페셜 편(16분 06초 · 서연·태훈). 자동차의 겉모습과 뼈대를 결정하는 공기역학과 차체 설계를 세 덩어리로 정리했습니다. ① 속도가 2배면 저항은 4배·필요 마력은 8배라는 공식과 Cd 값 vs 전면 투영면적(CdA), 빗방울과 캄테일, 액티브 에어 플랩·에어 커튼·플러시 도어 핸들·언더커버, ② 양력을 끊는 스포일러 vs 다운포스를 만드는 리어 윙·DRS, 프론트 스플리터와 벤투리 효과의 디퓨저·사이드 스커트, ③ 모노코크(유니바디) vs 바디 온 프레임(래더 프레임)의 장단점과 전기차 시대의 스케이트보드 플랫폼·셀 투 바디(CTB)·기가캐스팅까지 한 번에 정리했습니다.</description>
